@@ -1,16 +1,20 @@
 * { 
-margin: 0; 
-padding: 0; 
-box-sizing: border-box; 
-font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif; 
 } 
 body { 
-background: #f4f4f4; 
+    background: #f4f4f4; 
+    overflow-x: hidden; /* Evita barra de rolagem horizontal quebrada no mobile */
 } 
 .container { 
-display: flex; 
+    display: flex; 
+    position: relative;
+    min-height: calc(100vh - 68px);
 } 
 .content { 
-flex: 1; 
-padding: 20px; 
+    flex: 1; 
+    padding: 20px; 
+    width: 100%;
 }
