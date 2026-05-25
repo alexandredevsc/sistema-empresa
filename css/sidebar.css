@@ -1,31 +1,36 @@
 .sidebar {
     width: 250px;
     background: #0f172a;
-    min-height: 100vh;
+    min-height: calc(100vh - 68px); /* Desconta a altura aproximada do header */
     padding: 20px;
+    transition: all 0.3s ease;
 }
 .sidebar ul {
     list-style: none;
 }
 .sidebar li {
     margin-bottom: 20px;
-
 }
 .sidebar a {
-color: white;
-text-decoration: none;
-
-}
-.sidebar.active {
+    color: white;
+    text-decoration: none;
     display: block;
-
 }
+.sidebar a:hover {
+    color: #2563eb;
+}
+
 @media(max-width: 768px) {
     .sidebar {
         display: none;
         position: absolute;
         left: 0;
-        top: 80px;
-
+        top: 68px; /* Ajustado para alinhar perfeitamente abaixo do header */
+        width: 200px;
+        z-index: 999; /* Garante que ficará por cima dos cards e tabelas */
+        min-height: 100vh;
+    }
+    .sidebar.active {
+        display: block !important;
     }
 }
